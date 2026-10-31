@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: media-ai-app
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app_web:app
