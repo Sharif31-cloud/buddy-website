@@ -1,6 +1,0 @@
-flask
-gunicorn
-audd
-yt-dlp
-google-genai
-requests
